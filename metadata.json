@@ -1,0 +1,5 @@
+{
+  "name": "PlantPal",
+  "description": "An AI-powered plant care assistant that helps users monitor plant health and get care recommendations.",
+  "requestFramePermissions": []
+}
